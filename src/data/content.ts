@@ -83,7 +83,7 @@ export const timeline: TimelineEntry[] = [
 export const socials: SocialLink[] = [
   { label: "GitHub", href: "https://github.com/fukuhara-ran" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/reksa-panduasa-b8ba122bb/" },
-  { label: "Email", href: "mailto:reksa@example.com" },
+  { label: "Email", href: "mailto:officialreksapanduasa@gmail.com" },
 ];
 
-export const email = "reksa@example.com";
+export const email = "officialreksapanduasa@gmail.com";
