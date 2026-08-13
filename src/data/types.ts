@@ -11,7 +11,7 @@ export interface StackCategory {
 }
 
 export interface Stat {
-  value: string;
+  value: string | React.ElementType;
   label: string;
 }
 

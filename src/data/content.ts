@@ -1,3 +1,4 @@
+import { InfinityIcon } from "@phosphor-icons/react";
 import type { Project, StackCategory, Stat, SocialLink, TimelineEntry } from "./types";
 
 export const techMarquee: string[] = [
@@ -51,8 +52,8 @@ export const stack: StackCategory[] = [
 export const stats: Stat[] = [
   { value: "1+", label: "Years experience" },
   { value: "3+", label: "Projects shipped" },
-  { value: "2", label: "Companies worked with" },
   { value: "1k+", label: "Users served" },
+  { value: InfinityIcon, label: "Glass of coffee" },
 ];
 
 export const timeline: TimelineEntry[] = [

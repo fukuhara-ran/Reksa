@@ -14,7 +14,9 @@ export default function Stats() {
           }`}
         >
           <div className="text-[32px] sm:text-[52px] font-black tracking-[-2px] leading-none">
-            {stat.value}
+            {typeof stat.value === "string"
+              ? stat.value
+              : <stat.value size={52} weight="bold" />}
           </div>
           <div className="mt-2 text-[11px] uppercase tracking-[0.18em] text-grey">
             {stat.label}

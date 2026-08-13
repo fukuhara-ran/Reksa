@@ -18,13 +18,12 @@ export default function ProjectCard({ project, wide }: ProjectCardProps) {
         className={[
           "group relative bg-bone p-7 sm:p-8 min-h-60 sm:min-h-70",
           "flex flex-col justify-between overflow-hidden h-full no-underline",
-          "transition-colors duration-250",
-          project.href
-            ? "hover:bg-acid active:scale-[0.98]"
-            : "pointer-events-none",
+          "transition-colors duration-400 hover:bg-acid",
+          project.href ? "cursor-pointer active:scale-[0.98]" : "cursor-default",
         ].join(" ")}
         tabIndex={project.href ? 0 : -1}
         aria-label={project.href ? `View project: ${project.title}` : undefined}
+        onClick={!project.href ? (e) => e.preventDefault() : undefined}
       >
         {/* tag */}
         <div className="font-mono text-xs tracking-wide text-grey transition-colors duration-250 group-hover:text-ink">
